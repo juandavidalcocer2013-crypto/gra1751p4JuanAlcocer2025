@@ -1,0 +1,551 @@
+/* ===================================
+   CSS Reset
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================================
+   Body Styles
+   =================================== */
+body {
+    background-color: #ccc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===================================
+   Fixed-Width Centered Wrapper
+   =================================== */
+.wrapper {
+    width: 1366px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    min-height: 100vh;
+}
+
+/* ===================================
+   Header Styles
+   =================================== */
+header {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 0.9em;
+    color: #f0c040;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* ===================================
+   Navigation Styles
+   =================================== */
+nav {
+    background-color: #222;
+    padding: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0;
+}
+
+nav ul li {
+    flex: 1;
+    text-align: center;
+}
+
+nav ul li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 18px 15px;
+    font-weight: 500;
+    font-size: 0.95em;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #f0c040;
+    color: #000;
+    border-bottom: 3px solid #d4a837;
+}
+
+/* ===================================
+   Main Content Area
+   =================================== */
+main {
+    min-height: 400px;
+}
+
+.content {
+    padding: 40px 60px;
+}
+
+.content h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #000;
+    border-bottom: 3px solid #f0c040;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.content h3 {
+    font-size: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.content p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* ===================================
+   Hero Section with Overlay
+   =================================== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.overlay h2 {
+    font-size: 3em;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    color: #fff;
+    border: none;
+}
+
+.overlay p {
+    font-size: 1.3em;
+    font-weight: 300;
+    color: #f0c040;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* ===================================
+   Video and Map Embed Containers
+   =================================== */
+.video,
+.map {
+    padding: 40px 60px;
+    text-align: center;
+}
+
+.video h3,
+.map h3 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.video iframe,
+.map iframe {
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+    display: block;
+}
+
+/* ===================================
+   News Items
+   =================================== */
+.news-item {
+    padding: 25px 60px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.news-item:last-child {
+    border-bottom: none;
+}
+
+.news-item .date {
+    font-size: 0.9em;
+    color: #f0c040;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.news-item h3 {
+    font-size: 1.6em;
+    margin-bottom: 12px;
+    color: #000;
+}
+
+.news-item p {
+    line-height: 1.8;
+    color: #555;
+}
+
+/* ===================================
+   Music/Album Grid
+   =================================== */
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px 60px;
+}
+
+.album-item {
+    text-align: center;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.album-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.album-item img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.album-item h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.album-item p {
+    font-size: 0.95em;
+    color: #666;
+}
+
+/* ===================================
+   Video Grid
+   =================================== */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 40px 60px;
+}
+
+.video-item iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ===================================
+   Tour Table
+   =================================== */
+.tour-table {
+    padding: 40px 60px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table thead {
+    background-color: #000;
+    color: #fff;
+}
+
+table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.3s ease;
+}
+
+table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+table td {
+    padding: 15px;
+}
+
+table td a {
+    color: #f0c040;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+table td a:hover {
+    color: #d4a837;
+    text-decoration: underline;
+}
+
+/* ===================================
+   Photo Gallery with Hover Effect
+   =================================== */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 40px 60px;
+}
+
+.photo-gallery img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.photo-gallery img:hover {
+    filter: brightness(1.15);
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ===================================
+   Mailing List Form
+   =================================== */
+.mailing-form {
+    padding: 40px 60px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.mailing-form form {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mailing-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.mailing-form input[type="text"],
+.mailing-form input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+}
+
+.mailing-form input[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background-color: #f0c040;
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.mailing-form input[type="submit"]:hover {
+    background-color: #d4a837;
+}
+
+/* ===================================
+   Merch Product Grid
+   =================================== */
+.merch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px 60px;
+}
+
+.product-item {
+    text-align: center;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.product-item img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-item h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.product-item .price {
+    font-size: 1.2em;
+    color: #f0c040;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.product-item button {
+    padding: 12px 30px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.product-item button:hover {
+    background-color: #f0c040;
+    color: #000;
+}
+
+/* ===================================
+   Blog Posts
+   =================================== */
+.blog-post {
+    padding: 30px 60px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.blog-post:last-child {
+    border-bottom: none;
+}
+
+.blog-post .date {
+    font-size: 0.9em;
+    color: #f0c040;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.blog-post h3 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.blog-post p {
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* ===================================
+   Footer Styles
+   =================================== */
+footer {
+    background-color: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 30px 60px;
+    font-size: 0.85em;
+    line-height: 1.8;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ===================================
+   Responsive Image Rules
+   =================================== */
+img {
+    max-width: 100%;
+    height: auto;
+}
